@@ -1,9 +1,9 @@
 name: Python_ci
 on:
   push:
-    branches: [master]
+    branches: [Master]
   pull_request: 
-    branches: [master]
+    branches: [Master]
   workflow_dispatch:
 permissions: 
   contents: read
@@ -57,7 +57,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: task-tracker-package
-          patch: task-tracker.zip
+          path: task-tracker.zip
           retention-days: 7
           
           
