@@ -24,6 +24,7 @@ jobs:
         run: ruff check .
   test:
     name: Unit Test
+    needs: [lint]
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
